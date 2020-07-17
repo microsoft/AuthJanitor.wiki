@@ -9,6 +9,8 @@
 
 :wave: [Getting Started Managing Secrets](/microsoft/AuthJanitor/wiki/Getting-Started-Managing-Secrets)
 
+:cloud: [Deploying AuthJanitor Automation to Azure](/microsoft/AuthJanitor/wiki/Deploying-AuthJanitor-Automation-to-Azure)
+
 ***
 
 ## Extending AuthJanitor
