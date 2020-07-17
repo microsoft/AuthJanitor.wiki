@@ -5,8 +5,6 @@
 
 :man_mechanic: [Using AuthJanitor Without Automation](/microsoft/AuthJanitor/wiki/Using-AuthJanitor-Without-Automation)
 
-:hammer_and_wrench: [Setting up AuthJanitor](/microsoft/AuthJanitor/wiki/Setting-Up-AuthJanitor)
-
 :wave: [Getting Started Managing Secrets](/microsoft/AuthJanitor/wiki/Getting-Started-Managing-Secrets)
 
 :cloud: [Deploying AuthJanitor Automation to Azure](/microsoft/AuthJanitor/wiki/Deploying-AuthJanitor-Automation-to-Azure)
